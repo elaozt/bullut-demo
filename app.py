@@ -17,4 +17,4 @@ def home(request):
 
 urlpatterns = [path("", home)]
 
-execute_from_command_line(["manage.py", "runserver", "0.0.0.0:8080"]
+execute_from_command_line(["manage.py", "runserver", "0.0.0.0:8080"])
